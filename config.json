@@ -1,0 +1,9 @@
+{
+  "port": 5501,
+  "default_domains": [
+    "company.ru",
+    "company.local"
+  ],
+  "job_ttl_minutes": 30,
+  "max_upload_mb": 512
+}
